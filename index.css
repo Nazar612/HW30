@@ -1,0 +1,36 @@
+.square {
+    width: 100px;
+    height: 100px;
+    background-color: red;
+    animation-name: squareMove;
+    animation-duration: 5s;
+    animation-iteration-count: infinite;
+    position: absolute;
+    left: 10%;
+    top: 20%;
+}
+
+@keyframes squareMove {
+    0% {
+        top: 20%;
+    }
+
+    25% {
+        top: 80%;
+        left: 10%;
+        background-color: blue;
+    }
+
+    50% {
+        top: 80%;
+        left: 90%;
+        background-color: green;
+    }
+
+    75% {
+        top:20%;
+        left: 90%;
+        background-color: yellow;
+    }
+}
+
